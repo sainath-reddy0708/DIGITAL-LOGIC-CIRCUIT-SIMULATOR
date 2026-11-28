@@ -22,7 +22,7 @@ A Digital Logic Circuit Simulator developed using C programming language to simu
 - Concepts: Boolean Algebra, Digital Electronics
 - Tools: VS Code, Git, GitHub
 
-## Project Structure
+## Repository Structure
 
 ```text
 Digital-Logic-Circuit-Simulator/
@@ -45,6 +45,7 @@ Digital-Logic-Circuit-Simulator/
 │
 ├── README.md
 └── Makefile
+|__ LICENSE
 ```
 
 ## Working Principle
